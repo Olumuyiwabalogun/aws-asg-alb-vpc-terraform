@@ -1,0 +1,9 @@
+Set-Content .gitignore -Value @"
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+*.bak
+"@
